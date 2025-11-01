@@ -1,0 +1,10 @@
+name = "neovim-latest-error"
+main = "src/index.js"
+compatibility_date = "2025-06-17"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "${KV_NAMESPACE_ID}" # your KV namespace id (prod)
+
+[dev]
+port = 8787

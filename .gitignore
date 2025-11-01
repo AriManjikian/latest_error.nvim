@@ -1,0 +1,4 @@
+.wrangler
+latest_error_worker/.wrangler
+latest_error_worker/node_modules
+latest_error_worker/.env
